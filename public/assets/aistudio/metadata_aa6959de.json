@@ -1,0 +1,6 @@
+{
+  "name": "Caldas: Zona Sur",
+  "description": "Juego de acción estilo GTA en mundo abierto ambientado en toda el área urbana de Caldas, Antioquia sobre imágenes reales de Google Maps, con vehículos robables, peatones, misiones secundarias y clima dinámico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
